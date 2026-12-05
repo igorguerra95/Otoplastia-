@@ -1,36 +1,36 @@
 @import "tailwindcss";
 
 :root {
-  /* Paleta semântica em HSL — Creme Editorial, Branco Gelo & Azul Oceano */
+  /* Paleta semântica em HSL — Creme Editorial, Branco Gelo, Obsidiana & Ouro Champanhe */
   --background: 36 33% 95%;
   --surface-ice: 210 40% 98%;
   --surface-elevated: 37 38% 97%;
-  --surface-glass: 210 40% 98% / 0.72;
-  --surface-deep: 214 54% 11%;
-  --surface-deep-elevated: 213 47% 16%;
-  --surface-deep-glass: 214 50% 15% / 0.74;
+  --surface-glass: 210 40% 98% / 0.74;
+  --surface-deep: 26 14% 10%;
+  --surface-deep-elevated: 28 14% 15%;
+  --surface-deep-glass: 26 14% 13% / 0.78;
 
-  --foreground: 215 45% 12%;
-  --foreground-muted: 215 22% 36%;
+  --foreground: 28 14% 12%;
+  --foreground-muted: 28 10% 36%;
   --foreground-ice: 210 40% 98%;
-  --foreground-ice-muted: 212 28% 82%;
+  --foreground-ice-muted: 34 18% 81%;
 
-  --primary: 199 89% 48%;
-  --primary-deep: 201 94% 34%;
-  --primary-hover: 201 94% 28%;
-  --primary-soft: 199 84% 93%;
+  --primary: 38 45% 60%;
+  --primary-deep: 34 44% 34%;
+  --primary-hover: 34 46% 28%;
+  --primary-soft: 37 42% 91%;
 
   --border: 35 22% 84%;
-  --border-strong: 215 20% 72%;
-  --border-deep: 212 34% 24%;
+  --border-strong: 33 16% 70%;
+  --border-deep: 30 14% 23%;
 
   --danger: 0 72% 46%;
   --success: 162 72% 30%;
 
-  --shadow-card: 0 10px 30px -12px hsl(214 54% 11% / 0.08), 0 1px 2px hsl(214 54% 11% / 0.04);
-  --shadow-card-hover: 0 22px 44px -16px hsl(201 94% 34% / 0.16), 0 4px 12px hsl(214 54% 11% / 0.06);
-  --shadow-glass: 0 24px 60px -20px hsl(214 60% 6% / 0.45);
-  --gradient-ocean: linear-gradient(135deg, hsl(199 89% 48% / 0.16), hsl(201 94% 34% / 0.06));
+  --shadow-card: 0 10px 30px -12px hsl(26 14% 10% / 0.08), 0 1px 2px hsl(26 14% 10% / 0.04);
+  --shadow-card-hover: 0 22px 44px -16px hsl(34 44% 34% / 0.16), 0 4px 12px hsl(26 14% 10% / 0.06);
+  --shadow-glass: 0 24px 60px -20px hsl(26 20% 4% / 0.5);
+  --gradient-accent: linear-gradient(135deg, hsl(38 45% 60% / 0.16), hsl(34 44% 34% / 0.06));
 }
 
 @theme inline {

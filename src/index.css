@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+:root {
+  /* Paleta semântica em HSL — Creme Editorial, Branco Gelo & Azul Oceano */
+  --background: 36 33% 95%;
+  --surface-ice: 210 40% 98%;
+  --surface-elevated: 37 38% 97%;
+  --surface-glass: 210 40% 98% / 0.72;
+  --surface-deep: 214 54% 11%;
+  --surface-deep-elevated: 213 47% 16%;
+  --surface-deep-glass: 214 50% 15% / 0.74;
+
+  --foreground: 215 45% 12%;
+  --foreground-muted: 215 22% 36%;
+  --foreground-ice: 210 40% 98%;
+  --foreground-ice-muted: 212 28% 82%;
+
+  --primary: 199 89% 48%;
+  --primary-deep: 201 94% 34%;
+  --primary-hover: 201 94% 28%;
+  --primary-soft: 199 84% 93%;
+
+  --border: 35 22% 84%;
+  --border-strong: 215 20% 72%;
+  --border-deep: 212 34% 24%;
+
+  --danger: 0 72% 46%;
+  --success: 162 72% 30%;
+
+  --shadow-card: 0 10px 30px -12px hsl(214 54% 11% / 0.08), 0 1px 2px hsl(214 54% 11% / 0.04);
+  --shadow-card-hover: 0 22px 44px -16px hsl(201 94% 34% / 0.16), 0 4px 12px hsl(214 54% 11% / 0.06);
+  --shadow-glass: 0 24px 60px -20px hsl(214 60% 6% / 0.45);
+  --gradient-ocean: linear-gradient(135deg, hsl(199 89% 48% / 0.16), hsl(201 94% 34% / 0.06));
+}
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-surface-ice: hsl(var(--surface-ice));
+  --color-surface-elevated: hsl(var(--surface-elevated));
+  --color-surface-deep: hsl(var(--surface-deep));
+  --color-surface-deep-elevated: hsl(var(--surface-deep-elevated));
+
+  --color-foreground: hsl(var(--foreground));
+  --color-foreground-muted: hsl(var(--foreground-muted));
+  --color-ice: hsl(var(--foreground-ice));
+  --color-ice-muted: hsl(var(--foreground-ice-muted));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-deep: hsl(var(--primary-deep));
+  --color-primary-hover: hsl(var(--primary-hover));
+  --color-primary-soft: hsl(var(--primary-soft));
+
+  --color-border: hsl(var(--border));
+  --color-border-strong: hsl(var(--border-strong));
+  --color-border-deep: hsl(var(--border-deep));
+
+  --color-danger: hsl(var(--danger));
+  --color-success: hsl(var(--success));
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Lato", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: hsl(var(--primary) / 0.22);
+    color: hsl(var(--foreground));
+  }
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+.shadow-card-hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.shadow-glass {
+  box-shadow: var(--shadow-glass);
+}
+
+.glass-light {
+  background-color: hsl(var(--surface-glass));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-deep {
+  background-color: hsl(var(--surface-deep-glass));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.bg-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
